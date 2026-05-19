@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.pkl
+.env
+node_modules/
+dist/
+data/*.db
+backend/models/*.pkl
+outputs/
